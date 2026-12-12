@@ -6,3 +6,4 @@ test-results
 playwright-report
 coverage
 lcov.info
+package-lock.json
